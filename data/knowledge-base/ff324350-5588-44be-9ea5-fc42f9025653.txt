@@ -1,0 +1,190 @@
+WAREHOUSE ASSESSMENT DOCUMENT
+Site Visit Date: 11/17/2025 | Visit Type: First Visit
+Contact: madankumar@stackbox.xyz
+1. WAREHOUSE IDENTIFICATION & OVERVIEW
+1.1 Basic Information
+● Warehouse Type: FMCG Distribution Center
+● Industry Sector: FMCG Product Distribution
+● Primary Operations: Hub Supply & Billing Operations
+1.2 Facility Classification
+Hub Warehouse (Plant Code: 82)
+● Services: Pan India Hub Distribution
+● Export Operations
+● Monthly Volume: 8.5-10 lakh boxes
+● Around 8200 pallet position are for HUB storage
+Billing Warehouse (Plant Code: 81)
+● Services: Retail Customer Distribution
+● Monthly Volume: ~2 lakh boxes
+● Serves full Maharashtra except Nagpur
+● 90 Cr monthly value dispatch from billing warehouse
+● For 2 lakh boxes dispatched per day around 1.2 lakh is to be replenished daily from
+Hub warehouse to billing warehouse - this leads to huge productivity loss as billing
+and Hub both storage are under the same roof.
+● Around 3500 pallet positions storage for billing warehouse is allocated.
+Manufacturing facilities are based in Surat, Baddi, Goa and Chennai
+Total 8 Dock doors are there – all in mixed use (inbound and outbound) E-comm contributes
+12-15% of the business and MT contribu=tes around 30%
+
+-- 1 of 8 --
+
+2. STORAGE INFRASTRUCTURE
+2.1 Racking Configuration
+● Total Racks: 18 racks
+● Total Aisles: 13 aisles
+● Racking Type: G+6 configuration
+2.2 Pallet Position Capacity
+Storage Type 	Pallet Positions
+1-Deep Storage 	7,600
+2-Deep Storage 	1,440
+10-12 Deep Storage 	2,800
+Total Pallet Positions 	~11,840
+2.3 Storage Areas
+● Staging Area: 12,000 sq ft
+○ ⚠ Issue Identified: Insufficient size - causing bottleneck
+○ Current Status: Critical constraint for operations
+3. OPERATIONAL DETAILS
+3.1 Operating Hours & Shifts
+Morning Shift
+● Timing: 7:30 AM - 4:00 PM
+
+-- 2 of 8 --
+
+● Primary Focus: Truck unloading operations
+General Shift
+● Timing: 9:30 AM - 6:30 PM
+● Primary Focus: Standard operations
+Afternoon Shift
+● Timing: 11:00 AM - 8:00 PM
+● Dispatch Focusses
+3.2 Volume Metrics
+● Hub Warehouse Monthly Output: 8.5-10 lakh boxes
+● Billing Warehouse Monthly Output: 2 lakh boxes
+● Outbound Daily Truck Capacity: For Billing Warehouse : 25-30 trucks of small to 32ft;
+For HUB i.e Export+ Inter Hub transfer- (monthly 120 vehicle) i.e around 2-8 vehicles
+per day depending on the day.
+● Inbound Trucks: 10-15 vehicles per day (all 32ft to 40ft)
+● Total customer is around 350 and total active SKU is 260-300
+● For Modern Retail and E-Commerce the Picking happened a day earlier and Loading
+happens in morning - is possible because these order and planned and dispatch is by
+appointment booking - these are priority orders.
+● On an average 2000 boxes are loaded onto a truck, for mouth wash category it can
+reach upto even 4000.
+● Monthly around 25k to 1 lakh Boxes are shipped for inter hub transfers and around
+25-30 thousand boxes are shipped for export – these both are picked from Hub
+Warehouse plant code (82)
+DAILY OPERATION
+All order received has to be dispatched on same day except Modern Retail and E-comm
+for which the orders are received earlier and it is shipped on planned date.
+1. 7:30 - day start with unloading as priority. On an average 2:30 to 4 hr is the unloading
+time
+2. 9:30 - 11 AM - billing plan is received
+3. Vehivle is arranges
+4. 11 AM to 4PM RTGS received - order processed and order confirmation
+5. Picking is performed in parallel
+6. Transporter counts and verified the inventory at dock
+7. Loading onto the vehicle (mostly after 3PM)
+
+-- 3 of 8 --
+
+4. WORKFORCE STRUCTURE
+4.1 Total Manpower
+● Daily Workforce: ~120 personnel across three shifts
+● KDL Staff: 60 employees
+● Contract Labor: 55 laborers per day
+4.2 KDL Staff Breakdown
+Role 	Count
+Pickers 	22
+Reach Truck Operators (RT) 	6
+DIO (Documentation/Inventory Officers) 	10
+Quality Assurance 	1
+Warehouse In-charge 	2
+Supervisors 	6
+5. MATERIAL HANDLING EQUIPMENT
+5.1 Equipment Inventory
+
+-- 4 of 8 --
+
+Equipment Type 	Units
+Reach Trucks (RT) 	6
+Hand Operated Battery Trucks (HOBT) 	25
+Battery Operated Pallet Trucks (BOPT) 	3
+Electric Hand Operated Pallet Trucks (eHOPT) 	3
+Manual Shuttle Systems 	5
+5.2 Automation Level
+● Current System: Manual Shuttle System
+6. WAREHOUSE MANAGEMENT SYSTEM
+● Primary System: SAP
+● WMS Provider: BCIL (Barcode Corporation India Ltd) WMS
+7. KEY CHALLENGES IDENTIFIED
+Current WMS Capability Issues
+1. Trivial work order management - Work order is allocated based ondelivery. One dispatch
+number can have only one Person allocated to task. Inefficient. Picker now and then
+connect on call to the office for direction – huge loss of productivity
+While receiving the Receing and Putaway has to be done by the same person so there
+is not Unloading Palletization and Putaway task happening in parallel.
+2. HHT do nnot show all the SKU in the pick list.
+
+-- 5 of 8 --
+
+3. Loading is not performed through wms guided HHT. If done through the WMS guided
+HHT based loading then transporter verification and dispute handling can be faster.
+4. For storage there is no system check for storage – like for one pallet position capacity
+bin multiple pallet can be mapped and wms do not through any error.
+5. 70% of th4e inbound cases contains unique QR codes – THis has to be scanned
+manually — leading to very slow unloading – automated WMS guided conveyor based
+receiving
+6. Inventory count process is trivial – has to ahevv modern Bin level, SKU level and WMS
+guided wall to wall inventory count ability
+7. Staging Area Bottleneck
+● Current Size: 12,000 sq ft
+● Status: Insufficient for operations
+● Impact: Creates operational bottleneck
+8. Storage unitilization in dense storage racks (multi deeps bins) is very inefficient. Shuttle
+movement is from on side leading to huge storage untilization inefficiency — this will
+create bottleneck when volume increase in warehi=ouse in future.
+9. Pallet if placed in wrong bin/location cannot be traced – thenre is no facility in current
+wms where when a pallet is scanned it shows it mapped location – huge time loss of
+picker
+10. GIN, GRN etc triggers in SAP are manual — not linked to receiving and loading by WMS
+guided activity
+11. Current WMS UI is not intuitive and has issues: After receiving is complete for a pallet
+screen goes to putaway – again it has to be moveed to receiving page forn next pallet
+receiving etc…
+12. Network issue in current WMS – if newwork issiue no Gracefully handled – picker dont
+know if the pallet is not mapped.
+Monthly vehicle detention is around 10-15 vehicles
+On 7th 14th 21st and 28 th of the monthe is known as phasing day - 50% increase in shipment
+and in the mon th end peak the volume is 2 times.
+8. IMPROVEMENT OBJECTIVES & KPIs
+Objective 	Target
+Storage Efficiency 	Improve by 25%
+
+-- 6 of 8 --
+
+Shuttle Storage Productivity 	Improve by 30%
+Detention/Demurrage 	ZERO
+Shipment Errors 	ZERO
+FEFO Compliance 	100%
+Dispatch Productivity 	+20%
+Putaway Productivity 	+20%
+9. RECOMMENDATIONS & NEXT STEPS
+Immediate Actions Required
+1. Establish current productivity metrics
+○ On 12th November: total pallet touches for picking was 1816 and 11,500 boxed
+were picked by 14 Picker + 14 helper.
+○ 1 vehicle unloading is performed by 1 Supervisor + 3 unloaded
+10. NOTES FOR NEXT VISIT
+● Measure actual staging area throughput
+● Count exact dock doors
+● Time study for key processes
+● Interview operators for pain points
+● Review safety incidents history
+● Analyze peak vs. average volumes
+● Review maintenance logs
+● Assess training programs
+
+-- 7 of 8 --
+
+● Evaluate vendor performance
+
+-- 8 of 8 --
